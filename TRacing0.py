@@ -5,7 +5,7 @@ def get_number_of_racers():
    numberof_racers = input("how many players (2 , 4) ? ")
    if numberof_racers.isdigit() : 
       numberof_racers = int(numberof_racers)
-      if 2 <= int(numberof_racers) <= 4 :        
+      if 2 <= numberof_racers <= 4 :
               return numberof_racers
       else :         
               print("the number of players most be between 2 and 4 .")
