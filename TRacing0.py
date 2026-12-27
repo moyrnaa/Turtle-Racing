@@ -8,7 +8,7 @@ def get_number_of_racers():
       if 2 <= numberof_racers <= 4 :
               return numberof_racers
       else :         
-              print("the number of players most be between 2 and 4 .")
+              print("the number of players must be between 2 and 4 .")
               continue
    else :
       print("please type a digit between 2 and 4 .")
