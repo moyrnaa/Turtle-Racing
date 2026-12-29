@@ -28,9 +28,9 @@ def race(colors):
 			distance = random.randrange(1, 20)
 			racer.forward(distance)
 
-			x, y = racer.pos()
-			if y >= HEIGHT // 2 - 10:
-				return colors[turtles.index(racer)]
+		best = max(racer.ycor() for racer in turtles)
+		if best >= HEIGHT // 2 - 10:
+			return random.choice([color for color, racer in zip(colors, turtles) if racer.ycor() == best])
 
 def create_turtles(colors):
 	turtles = []
