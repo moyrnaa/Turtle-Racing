@@ -2,8 +2,8 @@
 def get_number_of_racers():
  
  while True : 
-   numberof_racers = input("how many players (2 , 4) ? ")
-   if numberof_racers.isdigit() : 
+   numberof_racers = input("how many players (2 to 4) ? ")
+   if numberof_racers.isdecimal() :
       numberof_racers = int(numberof_racers)
       if 2 <= numberof_racers <= 4 :
               return numberof_racers
